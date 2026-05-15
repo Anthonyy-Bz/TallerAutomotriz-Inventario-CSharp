@@ -1,6 +1,6 @@
 # Módulo de Inventario - Sistema de Taller Automotriz
 
-Este repositorio contiene exclusivamente el **Módulo de Inventario**, desarrollado como un proyecto académico para la Universidad de Guayaquil. El objetivo principal fue implementar una solución funcional para el control de stock y gestión de repuestos.
+Este repositorio contiene exclusivamente el **Módulo de Inventario**, desarrollado como un proyecto académico para la Universidad. El objetivo principal fue implementar una solución funcional para el control de stock y gestión de repuestos.
 
 ##Alcance del Módulo
 Este desarrollo se centra únicamente en la gestión de inventarios, permitiendo:
